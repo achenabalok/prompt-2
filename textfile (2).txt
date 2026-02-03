@@ -1,0 +1,21 @@
+{
+  "scene_description": {
+    "location": "Cold interrogation room with teal-blue brick tiled wall, cinematic still from 'Basic Instinct' (1992)",
+    "vibe": "Intense seductive power, classic film-noir tension, commanding presence",
+    "lighting": "Teal-blue ambient room light, strong directional key from left casting long shadows, rim light sculpting figure and legs, high contrast, dramatic neo-noir mood",
+    "camera_settings": "35mm anamorphic lens, f/2.0, shallow depth of field, cinematic film grain, subtle lens breathing, ultra-photorealistic 8k, 'Basic Instinct' color palette (cool teal shadows, warm skin highlights)"
+  },
+  "primary_subjects": [
+    {
+      "character": "attached celebrity lookalike",
+      "role": "Interrogation subject / ultimate femme fatale",
+      "action": "Seated in black metal chair, legs crossed seductively (right over left), right arm casually draped over chair back, left hand resting on thigh, upper body leaning back slightly, hips angled forward, piercing direct stare at camera, lips parted in confident half-smile",
+      "details": "Sleeveless white high-neck mini dress clinging to curves, bare toned legs with glossy sheen, white pointed high heels, long dark glossy hair with loose waves, smoky cat-eye makeup, bold red lips, gold bracelet on right wrist"
+    }
+  ],
+  "environment_details": {
+    "crowd": "None – solitary cinematic intensity",
+    "architecture": "Teal-blue brick tiled wall, black metal chair, concrete floor",
+    "fidelity": "Hyper-realistic 8k, lifelike skin under cold light, fabric detail, hair shine, precise 'Basic Instinct' Catherine Tramell pose, lighting, and atmosphere"
+  }
+}
